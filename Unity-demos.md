@@ -8,6 +8,7 @@ This TPC was built from the ground up to offer flexible movement parameters and 
 * -Slope acceleration/deceleration
 * -Coyote jump system (like in the Mario games, allows players to hit the jump button for a brief period after walking off an edge)
 * -Classic 3D Zelda style auto-jump off ledges
+* -Air time
 * -Sprint with acceleration
 * -Short/Long vaulting (animations a WIP)
 * -Foot Inverse Kinematics module (can be enabled/disabled depending on desired performance target)
